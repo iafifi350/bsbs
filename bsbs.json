@@ -10,5 +10,5 @@
     "17": "voices/17.mp3",
     "14": "voices/14.mp3"
   },
-  "css": ".arch{position:relative;width:min(300px,80vw);margin:30px auto 0}\n.arch::before{content:\"\";position:absolute;inset:-12px -12px 28% -12px;border:1px solid #6e1f2b4d;border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}\n.arch img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:999px 999px 0 0;border:0;box-shadow:none;margin:0;-webkit-mask:linear-gradient(#000 62%,transparent 97%);mask:linear-gradient(#000 62%,transparent 97%)}\n.wtop .date{margin-top:4px}\n.hl{height:44px}\n"
+  "css": ".arch{position:relative;width:min(300px,80vw);margin:30px auto 0}\n.arch::before{content:\"\";position:absolute;inset:-12px -12px 28% -12px;border:1px solid #6e1f2b4d;border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none}\n.arch img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:999px 999px 0 0;border:0;box-shadow:none;margin:0;-webkit-mask:linear-gradient(#000 62%,transparent 97%);mask:linear-gradient(#000 62%,transparent 97%)}\n.wtop .date{margin-top:4px}\n.hl{height:44px}\n\n.wtop>.scr{display:none}\n.wtop>.orn{margin-top:10px}\n"
 }
